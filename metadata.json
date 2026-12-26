@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Blitz 3D",
+  "description": "A professional 3D cricket batting game built with Three.js, Vite, and modular Vanilla JavaScript ES Modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
